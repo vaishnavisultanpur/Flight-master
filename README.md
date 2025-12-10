@@ -5,7 +5,7 @@
 A flight booking Django application written in Python, HTML, CSS & Javascript.
 This is the capstone project for CS50's Web Programming with Python and Javascript.
 
-#### Project Video: [Watch on Youtube](https://www.youtube.com/watch?v=3tD4OsuGmoo)
+
 
 
 <img alt="flight" src="https://user-images.githubusercontent.com/56977388/178156598-69491e88-bd9a-42dc-88f3-afeb02d7161e.png">
@@ -66,5 +66,14 @@ manage.py makemigrations` and `py manage.py migrate` in the project directory to
 - Run the command `py manage.py runserver` to run the web server.
 - Open web browser and goto `127.0.0.1:8000` url to start using the web application.
 
+### Screenshots 
+![home](/screenshots/home.png?raw=true "home")
+![login](/screenshots/login.png?raw=true "login")
+![signup](/screenshots/signup.png?raw=true "signup")
+![flightlists](/screenshots/flightlists.png?raw=true "flightlists")
+![payment](/screenshots/payment.png?raw=true "payment")
+![passengerDetails](/screenshots/passengerDetails.png?raw=true "passengerDetails")
 
-Project video [https://youtu.be/3tD4OsuGmoo](https://youtu.be/3tD4OsuGmoo)
+
+
+
